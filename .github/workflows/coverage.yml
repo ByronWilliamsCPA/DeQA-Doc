@@ -23,7 +23,7 @@ jobs:
   upload-coverage:
     name: Upload Coverage to Qlty
     if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
-    uses: ByronWilliamsCPA/.github/.github/workflows/python-qlty-coverage.yml@cb0742cf00832b4e640a47dfca222047c2b70c1c # main
+    uses: ByronWilliamsCPA/.github/.github/workflows/python-qlty-coverage.yml@91d9e4d0bec77c0f42ebfe2fd3c1782eeb59adae # main
     with:
       coverage-artifact-name: coverage-reports
       coverage-file-path: coverage.xml
